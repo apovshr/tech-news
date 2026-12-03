@@ -22,3 +22,17 @@
   margin-top: 0;
   margin-bottom: 8px;
 }
+
+.tn-text{
+  color: var(--text);
+}
+
+.tn-text:hover{
+  color: var(--text);
+  text-decoration: underline;
+}
+
+.card{
+  background-color: transparent;
+  border: none;
+}

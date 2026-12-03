@@ -1,0 +1,7 @@
+.tn-news-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 10px;
+  align-items: stretch;
+  margin: 10px 5px 10px 5px;
+}

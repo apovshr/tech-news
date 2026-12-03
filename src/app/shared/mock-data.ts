@@ -10,7 +10,7 @@ export const MockData: NewsListModel[] = [
     imageUrl: 'https://gizmodo.com/app/uploads/2026/12/dario-sam-post-quantum-1600x1067.jpg',
     description:
       'The push to adopt quantum-resistant cryptography is taking on new urgency, but the government has yet to explain exactly what AI companies have discovered.',
-    date: '03.12.26',
+    date: '2026-12-03',
     category: newsCategory.AI,
     typeOfContent: typeOfContent.News,
     amountOfLikes: 10,
@@ -23,7 +23,7 @@ export const MockData: NewsListModel[] = [
     author: 'Mike Pearl',
     imageUrl: 'https://gizmodo.com/app/uploads/2026/12/altman-musk-vanity-fair-1600x1063.jpg',
     description: "The companies' CEOs don't get along, but their AI products can.",
-    date: '03.12.26',
+    date: '2026-11-30',
     category: newsCategory.AI,
     typeOfContent: typeOfContent.News,
     amountOfLikes: 2,
@@ -37,7 +37,7 @@ export const MockData: NewsListModel[] = [
     imageUrl: 'https://gizmodo.com/app/uploads/2026/12/Fujifilm-X-T6-hands-on-19-1600x1067.jpg',
     description:
       'The highly anticipated mirrorless camera has tons of improvements that might justify the higher price tag.',
-    date: '02.12.26',
+    date: '2026-11-27',
     category: newsCategory.Gadgets,
     typeOfContent: typeOfContent.News,
     amountOfLikes: 20,
@@ -51,7 +51,7 @@ export const MockData: NewsListModel[] = [
     imageUrl: 'https://gizmodo.com/app/uploads/2026/11/gta-6-on-xbox-14-1600x1067.jpg',
     description:
       'Rockstar now needs to beat the vibecoding decompilers to get its blockbuster game on PC.',
-    date: '25.11.26',
+    date: '2026-11-25',
     category: newsCategory.GameDev,
     typeOfContent: typeOfContent.News,
     amountOfLikes: 24,
@@ -65,7 +65,7 @@ export const MockData: NewsListModel[] = [
     imageUrl: 'https://gizmodo.com/app/uploads/2026/12/dario-sam-post-quantum-1600x1067.jpg',
     description:
       'The Huawei Watch Air is 6.9mm thick, works with iOS and Android, and is currently only sold in China.',
-    date: '10.12.26',
+    date: '2026-12-10',
     category: newsCategory.Gadgets,
     typeOfContent: typeOfContent.News,
     amountOfLikes: 0,
@@ -80,7 +80,7 @@ export const MockData: NewsListModel[] = [
       'https://gizmodo.com/app/uploads/2024/05/6cb21a1348288dc7390593a9f8ffbd89-1400x932.jpg',
     description:
       'The tech giant is racing to fully restore Outlook, Teams, and other Microsoft 365 services following a widespread outage.',
-    date: '13.11.26',
+    date: '2026-11-13',
     category: newsCategory.ITBusiness,
     typeOfContent: typeOfContent.News,
     amountOfLikes: 0,
@@ -93,7 +93,7 @@ export const MockData: NewsListModel[] = [
     author: 'Tom Hawking',
     imageUrl: 'https://gizmodo.com/app/uploads/2026/12/spotify-wrapped-alt-1600x1067.png',
     description: 'Coming soon to a social media timeline near you.',
-    date: '02.12.26',
+    date: '2026-12-02',
     category: newsCategory.Culture,
     typeOfContent: typeOfContent.Article,
     amountOfLikes: 0,
@@ -107,7 +107,7 @@ export const MockData: NewsListModel[] = [
     imageUrl: 'https://gizmodo.com/app/uploads/2026/12/skylrk-wired-earbuds-1-1600x1067.jpg',
     description:
       'Skylrk products will be available at Target next week and include a Bluetooth speaker and a power bank.',
-    date: '10.12.26',
+    date: '2026-12-12',
     category: newsCategory.Gadgets,
     typeOfContent: typeOfContent.Review,
     amountOfLikes: 0,

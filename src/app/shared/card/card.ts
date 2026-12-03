@@ -10,4 +10,8 @@ import {DatePipe, DecimalPipe, TitleCasePipe} from '@angular/common';
 })
 export class Card {
   @Input({required : true}) news!: NewsListModel;
+
+  onCardClick(): void {
+    console.log('you clicked');
+  }
 }

@@ -1,3 +1,6 @@
-@for (item of newsList; track item.id){
-  <tn-card [news]="item" />
-}
+<div class="tn-news-grid">
+  @for (item of newsList; track item.id){
+    <tn-card [news]="item" />
+  }
+</div>
+
