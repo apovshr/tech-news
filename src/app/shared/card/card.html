@@ -1,0 +1,11 @@
+<section class="card" style="max-width: 320px">
+  <img [src]="news.imageUrl" class="card-img-top" [alt] = "news.title">
+  <div class="card-body">
+    <a href="" class="tn-link">{{news.category}}</a>
+    <h4 class="card-title">{{news.title | titlecase}}</h4>
+    <p class="card-text">{{news.description}}</p>
+    <p> {{news.author}} · {{news.date | date:'dd.MM.yyyy'}}</p>
+    <p> {{news.amountOfLikes | number}}</p>
+    <a href="#" class="btn tn-btn">Read</a>
+  </div>
+</section>

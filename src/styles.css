@@ -6,3 +6,27 @@
   --btn-active: #022E5B;
   --btn-active-text: #dfefff;
 }
+
+.btn.tn-btn {
+  background-color: var(--btn-default);
+  border-color: var(--btn-default);
+  color: var(--text);
+}
+
+.btn.tn-btn:hover {
+  background-color: var(--btn-default);
+  border-color: var(--btn-active);
+  color: var(--btn-active);
+}
+
+.btn.tn-btn:active {
+  background-color: var(--btn-active);
+  border-color: var(--btn-active);
+  color: var(--btn-active-text);
+}
+
+body{
+  background-color: var(--background);
+  color: var(--text);
+  font-family: "Inter", sans-serif;
+}
