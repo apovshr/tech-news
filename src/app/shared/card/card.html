@@ -2,6 +2,11 @@
   <img [src]="news.imageUrl" class="card-img-top" [alt] = "news.title" (click)="onCardClick()">
   <div class="card-body">
     <a href="" class="tn-link">{{news.category}}</a>
+    <div class="tn-tags">
+      @for (tag of news.tags; track tag) {
+        <span class="tn-tag">{{ tag }} </span>
+      }
+    </div>
     <h4 class="card-title tn-text" (click)="onCardClick()">{{news.title | titlecase}}</h4>
     <p class="card-text">{{news.description}}</p>
     <p class="tn-author-date"> {{news.author}} · {{news.date | date:'dd.MM.yyyy'}}</p>

@@ -36,3 +36,20 @@
   background-color: transparent;
   border: none;
 }
+
+.tn-tags{
+  color: #4188ff;
+  margin-bottom: 5px;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+}
+
+.tn-tag{
+  display: inline-flex;
+  align-items: center;
+  background-color:var(--accent);
+  border-radius: 4px;
+  padding: 2px 8px;
+}
+

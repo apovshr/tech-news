@@ -20,15 +20,16 @@ export enum typeOfContent{
 }
 
 export interface NewsListModel {
-  id : number;
-  status : newsStatus;
-  title : string;
-  author : string;
-  description : string;
-  imageUrl : string;
-  date : string;
-  category : newsCategory;
-  typeOfContent : typeOfContent;
-  amountOfLikes : number;
-  amountOfComments : number;
+  id: number;
+  status: newsStatus;
+  title: string;
+  author: string;
+  description: string;
+  imageUrl: string;
+  date: Date;
+  tags: string[];
+  category: newsCategory;
+  typeOfContent: typeOfContent;
+  amountOfLikes: number;
+  amountOfComments: number;
 }
