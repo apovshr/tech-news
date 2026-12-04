@@ -1,7 +1,12 @@
 <section class="card">
-  <img [src]="news.imageUrl" class="card-img-top" [alt] = "news.title" (click)="onCardClick()">
+  <div class="tn-image">
+    <img [src]="news.imageUrl" class="card-img-top" [alt] = "news.title" (click)="onCardClick()">
+    @if (likesPerHour > 20){
+      <p class="tn-badge-popular"> Trending </p>
+    }
+  </div>
   <div class="card-body">
-    <a href="" class="tn-link">{{news.category}}</a>
+      <a href="" class="tn-link">{{news.category}} </a>
     <div class="tn-tags">
       @for (tag of news.tags; track tag) {
         <span class="tn-tag">{{ tag }} </span>
@@ -9,7 +14,20 @@
     </div>
     <h4 class="card-title tn-text" (click)="onCardClick()">{{news.title | titlecase}}</h4>
     <p class="card-text">{{news.description}}</p>
-    <p class="tn-author-date"> {{news.author}} · {{news.date | date:'dd.MM.yyyy'}}</p>
+    <div class="tn-nav-author-type">
+      @switch (news.typeOfContent){
+        @case (ct.News){
+          <span class="tn-tag-news" href=""> News </span>
+        }
+        @case (ct.Article){
+          <span class="tn-tag-article" href=""> Article </span>
+        }
+        @case (ct.Review){
+          <span class="tn-tag-review" href=""> Review </span>
+        }
+      }
+      <p class="tn-author-date"> {{news.author}} · {{news.date | date:'dd.MM.yyyy'}}</p>
+    </div>
     <div class="stats">
       <span class="stat-item">
         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-hand-thumbs-up" viewBox="0 0 16 16">

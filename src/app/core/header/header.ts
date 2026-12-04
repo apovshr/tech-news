@@ -17,4 +17,6 @@ export class Header {
     title: "Tech News",
     year: new Date().getFullYear(),
   };
+
+  searchText: string = '';
 }

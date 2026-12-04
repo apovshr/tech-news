@@ -1,5 +1,5 @@
 import { Component, Input } from '@angular/core';
-import {NewsListModel} from '../models/news-list-model/news-list-model';
+import { NewsListModel, typeOfContent } from '../models/news-list-model/news-list-model';
 import {DatePipe, DecimalPipe, TitleCasePipe} from '@angular/common';
 
 @Component({
@@ -10,6 +10,11 @@ import {DatePipe, DecimalPipe, TitleCasePipe} from '@angular/common';
 })
 export class Card {
   @Input({required : true}) news!: NewsListModel;
+  @Input({required : true}) contentType!: typeOfContent;
+  @Input({required : true}) likesPerHour!: number;
+
+  ct = typeOfContent;
+
 
   onCardClick(): void {
     console.log('you clicked');

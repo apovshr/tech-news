@@ -1,6 +1,9 @@
 <div class="tn-news-grid">
   @for (item of newsList; track item.id){
-    <tn-card [news]="item" />
+    <tn-card [news]="item"
+     [contentType]="item.typeOfContent"
+     [likesPerHour]= calculateLikesPerHour(item)
+    />
   }
 </div>
 

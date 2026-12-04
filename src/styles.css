@@ -5,6 +5,8 @@
   --btn-default: #499BED ;
   --btn-active: #022E5B;
   --btn-active-text: #dfefff;
+  --disabled-bg: #b8bfd6;
+  --disabled-text: #7e818f;
 }
 
 .btn.tn-btn {
@@ -23,6 +25,11 @@
   background-color: var(--btn-active);
   border-color: var(--btn-active);
   color: var(--btn-active-text);
+}
+
+.btn.tn-btn-disabled {
+  background-color: var(--disabled-bg);
+  color : var(--disabled-text);
 }
 
 body{

@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import {NewsListModel} from '../../shared/models/news-list-model/news-list-model';
+import { NewsListModel, typeOfContent } from '../../shared/models/news-list-model/news-list-model';
 import {MockData} from '../../shared/mock-data';
 import {Card} from '../../shared/card/card';
 import {newsStatus} from '../../shared/models/news-list-model/news-list-model';
@@ -19,5 +19,14 @@ export class NewsList {
 
   filterPublishedNews(): void {
     this.newsList = MockData.filter((item) => item.status === newsStatus.Published);
+  }
+
+  protected readonly typeOfContent = typeOfContent;
+
+  calculateLikesPerHour(newsList: NewsListModel) {
+    const hoursPassed: number = (new Date().getTime() - newsList.date.getTime()) / (1000 * 60 * 60);
+    const likesPerHour: number = newsList.amountOfLikes / Math.max(hoursPassed, 1);
+
+    return likesPerHour;
   }
 }

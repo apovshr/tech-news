@@ -53,3 +53,55 @@
   padding: 2px 8px;
 }
 
+.tn-nav-author-type{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 5px;
+  gap: 8px;
+}
+
+.tn-tag-news{
+  display: inline-flex;
+  align-items: center;
+  border-radius: 4px;
+  padding: 2px 8px;
+  margin-bottom: 10px;
+  color: #ffffff;
+  background-color: #8587ff;
+}
+
+.tn-tag-article{
+  display: inline-flex;
+  align-items: center;
+  border-radius: 4px;
+  padding: 2px 8px;
+  margin-bottom: 10px;
+  color: #ffffff;
+  background-color: #ec8ff4;
+}
+
+.tn-tag-review{
+  display: inline-flex;
+  align-items: center;
+  border-radius: 4px;
+  padding: 2px 8px;
+  margin-bottom: 10px;
+  color: #ffffff;
+  background-color: #ac92ec;
+}
+
+.tn-image{
+  position: relative;
+}
+
+.tn-badge-popular{
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  color: #45b500;
+  background-color: #c6ffb0;
+  padding: 0 15px;
+  border-radius: 5px;
+  margin: 0;
+}
